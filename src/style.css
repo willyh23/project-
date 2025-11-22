@@ -1,0 +1,9 @@
+body { margin:0; padding: 0}
+#map { position:absolute; top:0; bottom:0; width:100% }
+    #timeSlider {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+}
